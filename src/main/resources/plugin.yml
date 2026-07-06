@@ -1,0 +1,10 @@
+name: dsoCraftShopNEW
+version: '1.0-SNAPSHOT'
+main: org.maks.dsoCraftShopNEW.DSOCraftShop
+api-version: '1.20'
+
+commands:
+  ranks:
+    description: Opens the ranks GUI showing available ranks and their benefits
+    usage: /ranks
+

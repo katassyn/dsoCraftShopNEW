@@ -1,0 +1,73 @@
+# DSOCraft Shop Configuration
+
+# API Configuration
+api:
+  # Your shop website URL
+  url: "https://dsocraft.pl/api/plugin.php"
+
+  # API key from database (shop_api_keys table)
+  # IMPORTANT: Change this to your actual API key!
+  key: "CHANGE_ME"
+
+  # Connection timeout in milliseconds (how long to wait for connection to establish)
+  # Default: 10000 (10 seconds)
+  connect-timeout: 10000
+
+  # Read timeout in milliseconds (how long to wait for API response)
+  # Default: 15000 (15 seconds)
+  read-timeout: 15000
+
+# How often to check for new orders (in seconds)
+# Default: 60 seconds (1 minute)
+check-interval: 60
+
+# Debug mode - shows more detailed logs
+debug: false
+
+# Messages
+messages:
+  delivery-success: "&a&l[SHOP] &aYour purchase has been delivered!"
+  delivery-offline: "&c&l[SHOP] &cYou have pending deliveries! They will be delivered when you're online."
+
+# Sound effects
+sounds:
+  delivery: "ENTITY_PLAYER_LEVELUP"
+
+# Item configurations
+items:
+  andermant:
+    display: "§5&lAndermant"
+    lore:
+      - "§o&7Premium currency"
+  premium_1d:
+    display: "§6Premium Package - 1d"
+    lore:
+      - "§o&7Right click to get Premium membership"
+  premium_7d:
+    display: "§6Premium Package - 7d"
+    lore:
+      - "§o&7Right click to get Premium membership"
+  premium_30d:
+    display: "§6Premium Package - 30d"
+    lore:
+      - "§o&7Right click to get Premium membership"
+  deluxe_1d:
+    display: "§4Deluxe Package - 1d"
+    lore:
+      - "§o&7Right click to get Deluxe membership"
+  deluxe_7d:
+    display: "§4Deluxe Package - 7d"
+    lore:
+      - "§o&7Right click to get Deluxe membership"
+  deluxe_30d:
+    display: "§4Deluxe Package - 30d"
+    lore:
+      - "§o&7Right click to get Deluxe membership"
+  class_reset:
+    display: "Class Reset"
+    lore:
+      - "§o&7Right click to reset your class"
+  event_attrie:
+    display: "§3Event Attrie"
+    lore:
+      - "§o&7Right click to get Event attrie for 30d"
